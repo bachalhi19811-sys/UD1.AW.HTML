@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercici 7</title>
+</head>
+
+<body>
+
+<h1>Enunciat</h1>
+
+<table border="1" width="750" height="320"
+       style="table-layout: fixed; font-size: 13px;">
+    <caption>Taula B. Resultat</caption>
+
+    <tr>
+        <td rowspan="3" width="205" align="center"
+            style="background-color:blue">
+
+            <h3>Formulari</h3>
+
+            <form>
+                Nom: <input type="text" name="nom"><br>
+
+                P: <input type="password" name="password"><br>
+
+                SQR: <br>
+                <textarea name="sqr" rows="3" cols="10"></textarea><br>
+
+                Professió:
+                <input type="checkbox" name="professio"> Estudiant
+                <input type="checkbox" name="professio"> Treball<br>
+
+                Estat Civil:
+                <input type="radio" name="estat"> Sí
+                <input type="radio" name="estat"> No<br>
+
+                Edat:
+                <select>
+                    <option>Entre 16 i 20</option>
+                    <option>Entre 21 i 30</option>
+                    <option>Més de 30</option>
+                </select><br>
+
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </form>
+
+        </td>
+
+        <td colspan="2"
+            style="background-color:red">
+
+            <h3>Aquí provar tots els estils de lletres</h3>
+
+            <b>Negreta</b>
+            <i>Itàlica</i>
+            <u>marcada</u>
+            <b><i>Destacada</i></b>
+            "Entre comes"
+            <small>Lletra petita</small>
+            <b>Remarcada</b>
+            <del>llegeix</del>
+            = 1; m<sup>2</sup>
+
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" align="right"
+            style="background-color:gray">
+
+            <h3>Aquí provar tots els tipus d'enllaços</h3>
+
+            <a href="#menu">Tornar al menu</a> |
+            <a href="#taulaA">Tornar a la Taula A. Estructura</a> |
+            <a href="https://www.google.es">Google</a> |
+            <a href="https://www.google.es/calendar">Calendari</a>
+
+        </td>
+    </tr>
+
+<tr>
+    <td rowspan="2" width="210" valign="top"
+        style="background-color:deeppink">
+
+        <b>Exemple de llistes ordenades</b>
+
+        <ol>
+            <li>Aplicacions Web</li>
+            <li>Sistemes operatius en xarxa</li>
+            <li>Seguretat</li>
+            <li>Bases de dades</li>
+        </ol>
+
+    </td>
+
+    <td rowspan="2" valign="top"
+        style="background-color:springgreen">
+
+        <h3>Exemple de llistes desordenades</h3>
+
+        <ul>
+            <li>Aplicacions Web</li>
+            <li>Sistemes operatius en xarxa</li>
+            <li>Seguretat</li>
+            <li>Bases de dades</li>
+        </ul>
+
+    </td>
+</tr>
+
+<tr>
+    <td rowspan="2" align="center"
+        style="background-color:yellow">
+
+        <h3>Inserirem un altre taula</h3>
+
+        Taula<br>
+        Prova
+
+        <table border="1">
+            <tr>
+                <td>A</td>
+                <td>B</td>
+                <td>C</td>
+                <td>D</td>
+            </tr>
+            <tr>
+                <td>E</td>
+                <td rowspan="2"></td>
+                <td></td>
+                <td>F</td>
+            </tr>
+            <tr>
+                <td>H</td>
+                <td>I</td>
+                <td>J</td>
+            </tr>
+        </table>
+
+    </td>
+</tr>
+
+    <tr>
+        <td colspan="2" align="center"
+            style="background-color:blueviolet">
+
+            <h3>Imatge</h3>
+
+            <img src="Imagen.png" width="135" height="85" alt="Imatge">
+
+        </td>
+    </tr>
+
+         
+    
+    <tr>
+        <td colspan="3" align="center"
+            style="background-color:lightsteelblue">
+
+            <h3>Aquí hi anirà el codi font</h3>
+
+            <pre>function comprovar() { if (document.f1.nom.value=="") {alert("Això no potser!"); return 0; } }</pre>
+
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
